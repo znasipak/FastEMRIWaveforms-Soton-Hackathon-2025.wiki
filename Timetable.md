@@ -1,6 +1,6 @@
 A tentative timetable for the weeks activities. Please note that times are subject to change throughout the week
 
-## Monday
+## Monday 03 March
 
 - 10:00 - 10:30: Welcome / coffee + pastries
 - 10:30 - 12:00: Set and assign task / projects for the week
@@ -8,22 +8,24 @@ A tentative timetable for the weeks activities. Please note that times are subje
 - 13:30 - 16:00: Work on assigned tasks
 - 16:00 - 17:00: Progress updates
 
-## Tuesday
+## Tuesday 04 March
 
 - 10:00 - 10:30: Organise tasks / coffee + pastries
 
-## Wednesday
+## Wednesday 05 March
 
 - 10:00 - 10:30: Organise tasks / coffee + pastries
 - 13:00 - 14:00: Gravitational self-force group seminar
     - Invited speaker: TBC
 
-## Thursday
+- 18:30 - 21:00: Tentative group dinner
+
+## Thursday 06 March
 
 - 10:00 - 10:30: Organise tasks / coffee + pastries
 - 14:00 - 15:00: Gravity seminar
      - Invited speaker: [Vanessa Graber](https://www.southampton.ac.uk/stag/news/seminars/2025/03/6-gravity.page) 
 
-## Friday
+## Friday 07 March
 
 - 10:00 - 10:30: Organise tasks / coffee + pastries
