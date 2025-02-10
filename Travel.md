@@ -21,3 +21,18 @@ A taxi or Uber from Heathrow is very expensive (usually around £120).
 3. From Southampton Airport: There are [Unilink U1C](https://www.unilinkbus.co.uk/services/UNIL/U1C) buses every 15 mins departing from the stop Airport Parkway Station. It takes around 15 to 25 minutes from the airport to the Highfield Interchange at the University of Southampton. You can also travel by [train](https://www.southwesternrailway.com/) from Southampton Airport Parkway to Southampton Central Station in the city centre. Taxis are available from the airport but are at a fixed fare that can be inordinately expensive. If you'd like to go by taxi, we suggest calling an Uber or Radio Taxi or else walking across the road, and through the covered bridge over the train tracks, to the taxi rank at the train station.
 
 4. From London City Airport: Take the London Underground to London Waterloo Station (first take the DLR Line in the direction of "Bank" or "Stratford"; at "Canning Town" change to the Jubilee Line in the direction of "Stanmore"; this takes you to London Waterloo). From London Waterloo there are frequent direct trains to Southampton; see "Arrving by Train" above.
+
+# Local transportation
+The most convenient method of local transportation is by [Unilink buses](https://www.unilinkbus.co.uk/).
+
+1. The easiest payment option is to Tap on/Tap off using any Credit/Debit card with contactless payment enabled. As long as you keep using the same card, the system will automatically charge the cheapest available daily fare. Remember to tap off before you leave the bus.
+
+2. You can also purchase single fare or day tickets using contactless payment or buy pre-paid tickets from the Unilink Bus app.
+
+Please refer to the maps below:
+
+[Unilink bus map](https://images-unilink.passenger-website.com/2023-09/Unilink_Network-Map_2023_MASTER.pdf)
+
+[Unilink bus map (city centre)](https://images-unilink.passenger-website.com/2023-12/Unilink_Where%20to%20catch_SOTON-CITY-CENTRE-STOPS_1223_MASTER_PRESS.pdf)
+
+Ubers are also readily available. The local taxi company [Radio Taxis](https://radiotaxisonline.co.uk/) is also reliable.
