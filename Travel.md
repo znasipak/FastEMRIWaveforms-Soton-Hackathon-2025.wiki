@@ -10,9 +10,9 @@ Southampton is well connected to London Heathrow, London Gatwick, Southampton Ai
 
 1. From London Heathrow Airport: Southampton is easily reached from Heathrow by public transport. 
 
-[National Express coaches](https://www.nationalexpress.com/en) can take you directly from Heathrow to Southampton within about 2 hours. If you land at Terminals 2 or 3, you need to walk a few minutes to Heathrow Central Bus Station. If you land at Terminals 4 or 5, you can take the coach from the arrivals section. The coach will stop at the University of Southampton and at Southampton Coach Station in the city centre. This coach is the most convenient option, but it only runs roughly every 2.5 hours. Tickets can be purchased online, at ticket machines in the Central Bus Station, or from the driver on the bus.
-Travel by train is also possible but less convenient. You can take a [RailAir](https://www.railair.com/) bus from Heathrow Central Bus Station or Terminal 5 to either Reading or Woking train station. From either Woking or Reading you can take a train to  Southampton..
-You can also take the London Underground to London Waterloo Station. From there, there are frequent direct trains to Southampton.
+    - [National Express coaches](https://www.nationalexpress.com/en) can take you directly from Heathrow to Southampton within about 2 hours. If you land at Terminals 2 or 3, you need to walk a few minutes to Heathrow Central Bus Station. If you land at Terminals 4 or 5, you can take the coach from the arrivals section. The coach will stop at the University of Southampton and at Southampton Coach Station in the city centre. This coach is the most convenient option, but it only runs roughly every 2.5 hours. Tickets can be purchased online, at ticket machines in the Central Bus Station, or from the driver on the bus.
+   - Travel by train is also possible but less convenient. You can take a [RailAir](https://www.railair.com/) bus from Heathrow Central Bus Station or Terminal 5 to either Reading or Woking train station. From either Woking or Reading you can take a train to  Southampton..
+   - You can also take the London Underground to London Waterloo Station. From there, there are frequent direct trains to Southampton.
 A taxi or Uber from Heathrow is very expensive (usually around £120).
  
 
