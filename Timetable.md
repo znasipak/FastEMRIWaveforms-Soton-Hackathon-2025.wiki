@@ -18,7 +18,7 @@ A tentative timetable for the weeks activities. Please note that times are subje
 - 13:00 - 14:00: Gravitational self-force group seminar
     - Invited speaker: TBC
 
-- 18:30 - 21:00: Tentative group dinner
+- **18:30 - 21:00: Tentative group dinner**
 
 ## Thursday 06 March
 
