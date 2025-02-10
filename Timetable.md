@@ -22,7 +22,7 @@ A tentative timetable for the weeks activities. Please note that times are subje
 
 - 10:00 - 10:30: Organise tasks / coffee + pastries
 - 14:00 - 15:00: Gravity seminar
-     - Invited speaker: TBD
+     - Invited speaker: [Vanessa Graber](https://www.southampton.ac.uk/stag/news/seminars/2025/03/6-gravity.page) 
 
 ## Friday
 
