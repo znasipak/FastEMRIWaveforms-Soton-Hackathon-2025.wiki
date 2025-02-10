@@ -1,6 +1,6 @@
 Welcome to the FastEMRIWaveforms-Soton-Hackathon-2025 wiki!
 
-This is the homepage for the 2025 FEW Hackathon hosted by the Gravity group at the University of Southampton. The workshop is taking place on 3 - 7 March 2025 in Building XX Room XXXX on the University of Southampton's Highfield campus. More information on the venue is found [here](https://github.com/znasipak/FastEMRIWaveforms-Soton-Hackathon-2025/wiki/Venue).
+This is the homepage for the 2025 FEW Hackathon hosted by the Gravity group at the University of Southampton. The workshop is taking place on **3 - 7 March 2025** in *Building 39 (B39), Room 2015* on the University of Southampton's Highfield campus. More information on the venue is found [here](https://github.com/znasipak/FastEMRIWaveforms-Soton-Hackathon-2025/wiki/Venue).
 
 A tentative timetable can be found [here](https://github.com/znasipak/FastEMRIWaveforms-Soton-Hackathon-2025/wiki/Timetable), though the schedule is subject to change based on the progress of different projects throughout the hackathon. 
 
