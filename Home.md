@@ -18,5 +18,6 @@ Below are also links to [accommodation](https://github.com/znasipak/FastEMRIWave
 
 - Zachary Nasipak - University of Southampton
 - Jonathan Thompson - University of Southampton
+- Christian Chapman-Bird - University of Birmingham 
 
 ![Funding partners](https://indico.cern.ch/event/1485758/attachments/2982042/5250814/logos.png)
