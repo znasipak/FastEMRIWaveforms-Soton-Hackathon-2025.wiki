@@ -2,10 +2,28 @@ A tentative timetable for the weeks activities. Please note that times are subje
 
 ## Monday
 
+- 10:00 - 10:30: Welcome / coffee + pastries
+- 10:30 - 12:00: Set and assign task / projects for the week
+- 12:00 - 13:30: Lunch
+- 13:30 - 16:00: Work on assigned tasks
+- 16:00 - 17:00: Progress updates
+
 ## Tuesday
+
+- 10:00 - 10:30: Organise tasks / coffee + pastries
 
 ## Wednesday
 
+- 10:00 - 10:30: Organise tasks / coffee + pastries
+- 13:00 - 14:00: Gravitational self-force group seminar
+    - Invited speaker: TBC
+
 ## Thursday
 
+- 10:00 - 10:30: Organise tasks / coffee + pastries
+- 14:00 - 15:00: Gravity seminar
+     - Invited speaker: TBD
+
 ## Friday
+
+- 10:00 - 10:30: Organise tasks / coffee + pastries
