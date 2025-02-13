@@ -21,5 +21,6 @@ Below are also links to [accommodation](https://github.com/znasipak/FastEMRIWave
 - Christian Chapman-Bird - University of Birmingham 
 - Niels Warburton - University College Dublin
 - Philip Lynch - AEI, Potsdam
+- Lorenzo Speri - ESA, the Netherlands
 
 ![Funding partners](https://indico.cern.ch/event/1485758/attachments/2982042/5250814/logos.png)
