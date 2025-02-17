@@ -18,15 +18,17 @@ Below are also links to [accommodation](https://github.com/znasipak/FastEMRIWave
 
 - Susanna Barsanti - University College Dublin
 - Christian Chapman-Bird - University of Birmingham 
-- Francisco Duque - AEI, Potsdam (Online)
-- Shubham Kejriwal - National University of Singapore (Online)
+- Francisco Duque* - AEI, Potsdam
+- Shubham Kejriwal* - National University of Singapore
 - Philip Lynch - AEI, Potsdam
 - Zachary Nasipak - University of Southampton
-- Maxime PIGOU - L2IT, Toulouse (Online)
-- Alessandro Santini - AEI, Potsdam (Online)
+- Maxime PIGOU* - L2IT, Toulouse
+- Alessandro Santini* - AEI, Potsdam
 - Lorenzo Speri - ESA, the Netherlands
 - Jonathan Thompson - University of Southampton
 - Niels Warburton - University College Dublin
 - Chris Whittall - University of Birmingham
+
+*Online participant
 
 ![Funding partners](https://indico.cern.ch/event/1485758/attachments/2982042/5250814/logos.png)
