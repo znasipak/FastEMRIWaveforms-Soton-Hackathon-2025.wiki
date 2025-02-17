@@ -16,7 +16,7 @@ A tentative timetable for the weeks activities. Please note that times are subje
 
 - 10:00 - 10:30: Organise tasks / coffee + pastries
 - 13:00 - 14:00: Gravitational self-force group seminar
-    - Invited speaker: TBC
+    - Invited speaker: Lorenzo Speri
 
 - **18:30 - 21:00: Tentative group dinner**
 
