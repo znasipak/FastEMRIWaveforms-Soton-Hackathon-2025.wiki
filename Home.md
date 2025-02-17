@@ -16,11 +16,17 @@ Below are also links to [accommodation](https://github.com/znasipak/FastEMRIWave
 
 ## Participants
 
-- Zachary Nasipak - University of Southampton
-- Jonathan Thompson - University of Southampton
+- Susanna Barsanti - University College Dublin
 - Christian Chapman-Bird - University of Birmingham 
-- Niels Warburton - University College Dublin
+- Francisco Duque - AEI, Potsdam (Online)
+- Shubham Kejriwal - National University of Singapore (Online)
 - Philip Lynch - AEI, Potsdam
+- Zachary Nasipak - University of Southampton
+- Maxime PIGOU - L2IT, Toulouse (Online)
+- Alessandro Santini - AEI, Potsdam (Online)
 - Lorenzo Speri - ESA, the Netherlands
+- Jonathan Thompson - University of Southampton
+- Niels Warburton - University College Dublin
+- Chris Whittall - University of Birmingham
 
 ![Funding partners](https://indico.cern.ch/event/1485758/attachments/2982042/5250814/logos.png)
