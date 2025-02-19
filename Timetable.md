@@ -18,7 +18,9 @@ A tentative timetable for the weeks activities. Please note that times are subje
 - 13:00 - 14:00: Gravitational self-force group seminar
     - Invited speaker: Lorenzo Speri
 - 16:00 - 17:00: CU-WAV EMRI subunit meeting
-- **18:30 - 21:00: Tentative group dinner**
+
+>[!NOTE] 
+>18:30 - 21:00: Tentative group dinner
 
 ## Thursday 06 March
 
