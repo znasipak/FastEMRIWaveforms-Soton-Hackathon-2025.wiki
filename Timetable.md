@@ -15,7 +15,8 @@ A tentative timetable for the weeks activities. Please note that times are subje
 - ***10:30 - 11:00: Coffee break***
 - 11:00 - 12:00: Work on assigned tasks
 - ***12:00 - 13:00: Lunch***
-- 13:00 - 16:30: Work on assigned tasks
+- 13:00 - 15:30: Work on assigned tasks
+- 15:30 - 16:30: Discussion on 1PA and hybrid models in FEW
 - 16:30 - 17:00: Progress updates
 
 >[!NOTE] 
