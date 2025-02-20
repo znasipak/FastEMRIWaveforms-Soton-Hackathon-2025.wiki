@@ -17,12 +17,15 @@ Below are also links to [accommodation](https://github.com/znasipak/FastEMRIWave
 ## Participants
 
 - Susanna Barsanti - University College Dublin
+- Patrick Bourg - Radboud University
 - Christian Chapman-Bird - University of Birmingham 
+- Alvin Chua* - National University of Singapore
 - Francisco Duque* - AEI, Potsdam
 - Shubham Kejriwal* - National University of Singapore
 - Philip Lynch - AEI, Potsdam
 - Zachary Nasipak - University of Southampton
 - Maxime PIGOU* - L2IT, Toulouse
+- Adam Pound - University of Southampton
 - Alessandro Santini* - AEI, Potsdam
 - Lorenzo Speri - ESA, the Netherlands
 - Jonathan Thompson - University of Southampton
