@@ -4,14 +4,15 @@ A tentative timetable for the weeks activities. Please note that times are subje
 
 - 10:00 - 10:30: Welcome + logistics
 - ***10:30 - 11:00: Coffee break***
-- 11:00 - 12:00: Set and assign task / projects for the week
+- 11:00 - 12:00: Set and assign task / projects for the week: Define plots/caption for the paper. Assign tasks to people and task for the day.
 - ***12:00 - 13:00: Lunch***
 - 13:00 - 16:00: Work on assigned tasks
-- 16:00 - 17:00: Progress updates
+- 16:00 - 16:30: Progress updates and open issues
+- 16:30 - 17:00: Actions for the next day
 
 ## Tuesday 04 March
 
-- 10:00 - 10:30: Organise tasks
+- 10:00 - 10:30: Daily Stand-up: Goals for the day. Each person self-assigns a task to be done by the end of the day
 - ***10:30 - 11:00: Coffee break***
 - 11:00 - 12:00: Work on assigned tasks
 - ***12:00 - 13:00: Lunch***
@@ -24,7 +25,7 @@ A tentative timetable for the weeks activities. Please note that times are subje
 
 ## Wednesday 05 March
 
-- 10:00 - 10:30: Organise tasks
+- 10:00 - 10:30: Daily Stand-up: Goals for the day. Each person self-assigns a task to be done by the end of the day
 - ***10:30 - 11:00: Coffee break***
 - 11:00 - 12:00: Work on assigned tasks
 - ***12:00 - 13:00: Lunch***
