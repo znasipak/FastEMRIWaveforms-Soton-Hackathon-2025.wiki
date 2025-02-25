@@ -8,7 +8,7 @@ Below are also links to [accommodation](https://github.com/znasipak/FastEMRIWave
 
 ## Resources
 
-- [Timetable](https://github.com/znasipak/FastEMRIWaveforms-Soton-Hackathon-2025/wiki/Timetable)
+- [Timetable](https://github.com/znasipak/FastEMRIWaveforms-Soton-Hackathon-2025/wiki/Timetable-in-UK-GMT-time)
 - [Venue](https://github.com/znasipak/FastEMRIWaveforms-Soton-Hackathon-2025/wiki/Venue)
 - [Travel](https://github.com/znasipak/FastEMRIWaveforms-Soton-Hackathon-2025/wiki/Travel)
 - [Accommodation](https://github.com/znasipak/FastEMRIWaveforms-Soton-Hackathon-2025/wiki/Accommodation)
