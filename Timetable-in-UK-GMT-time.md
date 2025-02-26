@@ -11,18 +11,19 @@
 - **13:00 - 16:00**: Work on assigned tasks  
 - **16:00 - 17:00**: **Check-out:** Discussion wrap-up, participant updates, and tasks for Western online participants.  
 
+> 📌 **18:30 - 21:00**: *Tentative group dinner* 🍽️  
+
 ## Tuesday, 4 March  
 
-- **09:30 - 10:30**: **Check-in & discussion with Singapore:** Topics include Superkludge, secondary spin, and resonance. Assign tasks for Eastern online and in-person participants.  
-- **10:30 - 11:00**: *Coffee break* ☕  
-- **11:00 - 12:00**: Work on assigned tasks  
-- **12:00 - 13:00**: *Lunch* 🍽️  
-- **13:00 - 15:45**: Work on assigned tasks  
+- **09:45 - 10:00**: **Check-in**
+- **10:00 - 11:00**: **Discussion with Singapore:** Topics include Superkludge, secondary spin, and resonance. Assign tasks for Eastern online and in-person participants.  
+- **11:00 - 11:30**: *Coffee break* ☕  
+- **11:30 - 12:45**: Work on assigned tasks  
+- **12:45 - 13:45**: *Lunch* 🍽️  
+- **13:45 - 15:45**: Work on assigned tasks  
 - **15:45 - 16:00**: **Wrap-up of the day**  
 - **16:00 - 17:00**: **Discussion on 1PA and hybrid models in FEW, merger ringdown.**  
   - **Check-out:** Discussion wrap-up  
-
-> 📌 **18:30 - 21:00**: *Tentative group dinner* 🍽️  
 
 ## Wednesday, 5 March  
 
