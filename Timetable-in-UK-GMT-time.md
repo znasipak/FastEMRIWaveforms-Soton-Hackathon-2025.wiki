@@ -11,7 +11,7 @@
 - **13:00 - 16:00**: Work on assigned tasks  
 - **16:00 - 17:00**: **Check-out:** Discussion wrap-up, participant updates, and tasks for Western online participants.  
 
-> 📌 **18:30 - 21:00**: *Tentative group dinner* 🍽️  
+> 📌 **18:30 - 21:00**: *Group dinner: [Kohinoor](https://kohinoorofkerala.co.uk/)* 🍽️  
 
 ## Tuesday, 4 March  
 
