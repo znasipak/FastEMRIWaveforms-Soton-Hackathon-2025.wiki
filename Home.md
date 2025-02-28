@@ -18,9 +18,11 @@ Below are also links to [accommodation](https://github.com/znasipak/FastEMRIWave
 
 - Susanna Barsanti - University College Dublin
 - Patrick Bourg - Radboud University
+- Ollie Burke - University of Glasgow
 - Christian Chapman-Bird - University of Birmingham 
 - Alvin Chua* - National University of Singapore
 - Francisco Duque* - AEI, Potsdam
+- Soichiro Isoyama* - National University of Singapore
 - Shubham Kejriwal* - National University of Singapore
 - Philip Lynch - AEI, Potsdam
 - Zachary Nasipak - University of Southampton
