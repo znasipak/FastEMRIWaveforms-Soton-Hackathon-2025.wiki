@@ -36,4 +36,8 @@ Below are also links to [accommodation](https://github.com/znasipak/FastEMRIWave
 
 *Online participant
 
+### Local Organizing Committee
+
+Zachary Nasipak, Jonathan Thompson, Adam Pound
+
 ![Funding partners](https://indico.cern.ch/event/1485758/attachments/2982042/5250814/logos.png)
