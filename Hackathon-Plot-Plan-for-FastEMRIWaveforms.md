@@ -1,6 +1,6 @@
 # **Hackathon Plot Plan for FastEMRIWaveforms**
 
-This document outlines the key plots for the paper associated with the new release of the FastEMRIWaveforms package. The plots are categorized based on their focus: **accuracy**, **speed**, and **science with EMRIs**. Each section can be expanded with additional plots as necessary. Each plot should have an accompanying text describing what the plot wants to communicate.
+This document outlines the key plots for the paper associated with the new release of the FastEMRIWaveforms package. The plots are categorized based on their focus: **accuracy**, **speed**, and **science with EMRIs**. Each section can be expanded with additional plots as necessary. Each plot should have an accompanying text describing what the plot wants to communicate. The goal is to implement two Python scripts per plot: one to generate the data to make the plot and one for generating the plot.
 
 ---
 
@@ -13,7 +13,7 @@ These plots will assess how closely the FastEMRIWaveforms results match referenc
   - **Y-axis:** Phase error (radians)  
   - **Goal:** Compare phase evolution of FEW-generated trajectories against a post-Newtonian (PN) benchmark after several years of inspiral.
 
-- **Plot Name:** _Trajectory Mismatch vs. Grid Density_  
+- **Plot Name:** _Trajectory Mismatch vs. ODE error_  
   - **X-axis:** ODE error
   - **Y-axis:** Dephasing against high-resolution reference trajectory  
   - **Goal:** Show how decreasing ODE error improves trajectory accuracy but with diminishing returns.
@@ -22,12 +22,12 @@ These plots will assess how closely the FastEMRIWaveforms results match referenc
 - **Plot Name:** _Mode Amplitude Errors_  
   - **X-axis:** Mode index (e.g., \( n \), \( m \), \( \ell \))  
   - **Y-axis:** Relative error in amplitude compared to Teukolsky solutions  
-  - **Goal:** Highlight discrepancies between different interpolation schemes (e.g., bicubic spline vs. neural network).  
+  - **Goal:** Highlight discrepancies.  
 
 ### **Waveform Module**
-- **Plot Name:** _Waveform Mismatch vs. Eccentricity_  
-  - **X-axis:** Initial eccentricity  
-  - **Y-axis:** Mismatch with reference waveforms  
+- **Plot Name:** _Waveform Mismatch vs. Eccentricity/Spin_  
+  - **X-axis:** Eccentricity/Spin
+  - **Y-axis:** Mismatch with reference waveforms
   - **Goal:** Show the accuracy of the waveform module at different eccentricities.  
 
 ---
@@ -36,15 +36,15 @@ These plots will assess how closely the FastEMRIWaveforms results match referenc
 These plots will measure the computational efficiency of different modules.
 
 ### **Trajectory Module**
-- **Plot Name:** _ODE Integration Time vs. Grid Density_  
-  - **X-axis:** Grid Density  
+- **Plot Name:** _ODE Integration Time vs. ODE error/Accuracy_  
+  - **X-axis:** ODE error
   - **Y-axis:** Computation time (ms)  
   - **Goal:** Demonstrate the trade-off between accuracy and speed in trajectory generation.
 
 ### **Amplitude Module**
 - **Plot Name:** _Interpolation Time per Mode_  
   - **X-axis:** Number of modes  
-  - **Y-axis:** Interpolation time (ms)  
+  - **Y-axis:** Generation time (ms)  
   - **Goal:** Compare the computational cost of different interpolation methods for mode amplitudes.
 
 ### **Waveform Module**
@@ -56,13 +56,13 @@ These plots will measure the computational efficiency of different modules.
 ---
 
 ## **3. Science (Physical Insights & Performance in Astrophysical Contexts)**  
-These plots will demonstrate how the FastEMRIWaveforms package contributes to scientific discoveries.
+These plots will demonstrate the impact of the new waveform model on the science of asymmetric binaries.
 
 ### **Trajectory Module**
-- **Plot Name:** _Inspiral Lifetime vs. Spin_  
-  - **X-axis:** Black hole spin \( a \)  
+- **Plot Name:** _Inspiral Lifetime vs. Spin/Eccentricity_  
+  - **X-axis:** Black hole spin and eccentricity \( a, e \)  
   - **Y-axis:** Inspiral duration (years)  
-  - **Goal:** Show how the spin of the primary black hole affects the inspiral time, relevant for LISA observation windows.
+  - **Goal:** Show how the spin of the primary black hole and eccentricity affects the inspiral time, relevant for LISA observation windows and formation scenarios, how does this compare to previous Peter and Matthew or 5PN?
 
 ### **Amplitude Module**
 - **Plot Name:** _SNR Comparison Between AAK and Kerr Models_  
@@ -71,13 +71,13 @@ These plots will demonstrate how the FastEMRIWaveforms package contributes to sc
   - **Goal:** Show where simpler models overestimate or underestimate the signal strength compared to fully relativistic Kerr waveforms.
 
 ### **Waveform Module**
-- **Plot Name:** _Sky Localization Error vs. Eccentricity_  
-  - **X-axis:** Initial eccentricity  
+- **Plot Name:** _Sky Localization Error vs. Eccentricity/Duration_  
+  - **X-axis:** Eccentricity/Duration
   - **Y-axis:** Uncertainty in sky localization (deg²)  
   - **Goal:** Show how including more waveform modes improves LISA’s ability to localize sources.
 
 ### **Additional Science Plots**
-- **Plot Name:** _Horizon Plot: Redshift Reachability_  
+- **Plot Name:** _RedshiftHorizon Plot_
   - **X-axis:** Primary mass \( M \) (in \( M_\odot \))  
   - **Y-axis:** Maximum redshift \( z \)  
   - **Goal:** Show how far LISA can detect EMRIs in redshift space.
@@ -92,10 +92,4 @@ These plots will demonstrate how the FastEMRIWaveforms package contributes to sc
   - **Y-axis:** Minimum detectable eccentricity/spin  
   - **Goal:** Determine the SNR threshold needed to measure small eccentricities and spins accurately.
 
----
-
-### **Next Steps**
-- Implement Python scripts for generating each plot.
-- Benchmark performance across different configurations.
-- Expand with additional plots as needed.
 
