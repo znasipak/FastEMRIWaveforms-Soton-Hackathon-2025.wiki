@@ -14,9 +14,9 @@ These plots will assess how closely the FastEMRIWaveforms results match referenc
   - **Goal:** Compare phase evolution of FEW-generated trajectories against a post-Newtonian (PN) benchmark after several years of inspiral.
 
 - **Plot Name:** _Trajectory Mismatch vs. Grid Density_  
-  - **X-axis:** Grid Density (number of points)  
-  - **Y-axis:** Mismatch with a high-resolution reference trajectory  
-  - **Goal:** Show how increasing grid density improves trajectory accuracy but with diminishing returns.
+  - **X-axis:** ODE error
+  - **Y-axis:** Dephasing against high-resolution reference trajectory  
+  - **Goal:** Show how decreasing ODE error improves trajectory accuracy but with diminishing returns.
 
 ### **Amplitude Module**
 - **Plot Name:** _Mode Amplitude Errors_  
@@ -75,6 +75,22 @@ These plots will demonstrate how the FastEMRIWaveforms package contributes to sc
   - **X-axis:** Initial eccentricity  
   - **Y-axis:** Uncertainty in sky localization (deg²)  
   - **Goal:** Show how including more waveform modes improves LISA’s ability to localize sources.
+
+### **Additional Science Plots**
+- **Plot Name:** _Horizon Plot: Redshift Reachability_  
+  - **X-axis:** Primary mass \( M \) (in \( M_\odot \))  
+  - **Y-axis:** Maximum redshift \( z \)  
+  - **Goal:** Show how far LISA can detect EMRIs in redshift space.
+
+- **Plot Name:** _MCMC Parameter Estimation: AAK vs. Kerr_  
+  - **X-axis:** Parameter values (e.g., mass, spin, eccentricity)  
+  - **Y-axis:** Posterior distributions  
+  - **Goal:** Compare the parameter estimation accuracy of AAK vs. Kerr waveforms.
+
+- **Plot Name:** _Fisher Matrix: Minimum Measurable Eccentricity and Spin_  
+  - **X-axis:** Signal-to-noise ratio (SNR)  
+  - **Y-axis:** Minimum detectable eccentricity/spin  
+  - **Goal:** Determine the SNR threshold needed to measure small eccentricities and spins accurately.
 
 ---
 
