@@ -1,6 +1,6 @@
 # **Hackathon Plot Plan for FastEMRIWaveforms**
 
-This document outlines the key plots needed to evaluate the performance of the FastEMRIWaveforms package. The plots are categorized based on their focus: **accuracy**, **speed**, and **science with EMRIs**. Each section can be expanded with additional plots as necessary.
+This document outlines the key plots for the paper associated with the new release of the FastEMRIWaveforms package. The plots are categorized based on their focus: **accuracy**, **speed**, and **science with EMRIs**. Each section can be expanded with additional plots as necessary. With each plot, we should have an accompanying text describing what point the plot wants to get across.
 
 ---
 
