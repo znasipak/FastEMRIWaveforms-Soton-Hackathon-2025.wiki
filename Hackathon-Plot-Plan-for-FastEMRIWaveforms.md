@@ -70,6 +70,11 @@ These plots will demonstrate the impact of the new waveform model on the science
   - **Y-axis:** Accumulated SNR  
   - **Goal:** Show where simpler models overestimate or underestimate the signal strength compared to fully relativistic Kerr waveforms.
 
+- **Plot Name:** _SNR per Harmonic Kerr Model_  
+  - **X-axis:** Harmonic mode n
+  - **Y-axis:** Harmonic mode m
+  - **Goal:** Color coded pixels in n,m to show the importance of different harmonic contributions for the Kerr model.
+
 ### **Waveform Module**
 - **Plot Name:** _Sky Localization Error vs. Eccentricity/Duration_  
   - **X-axis:** Eccentricity/Duration
