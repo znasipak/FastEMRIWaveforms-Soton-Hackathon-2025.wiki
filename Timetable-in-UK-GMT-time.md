@@ -15,7 +15,7 @@
 
 ## Tuesday, 4 March  
 
-- **09:45 - 10:00**: **Check-in**
+- **09:45 - 10:00**: **Check-in** Staff Lounge, Floor 4 Building 54
 - **10:00 - 11:00**: **Discussion with Singapore:** Topics include Superkludge, secondary spin, and resonance. Assign tasks for Eastern online and in-person participants.  
 - **11:00 - 11:30**: *Coffee break* ☕  
 - **11:30 - 12:45**: Work on assigned tasks  
@@ -27,7 +27,7 @@
 
 ## Wednesday, 5 March  
 
-- **09:30 - 10:30**: **Check-in:** Daily stand-up, goals for the day, and sync with Eastern participants.  
+- **09:30 - 10:30**: **Check-in:** Staff Lounge, Floor 4 Building 54. Daily stand-up, goals for the day, and sync with Eastern participants.  
 - **10:30 - 11:00**: *Coffee break* ☕  
 - **11:00 - 12:00**: Work on assigned tasks  
 - **12:00 - 13:00**: *Lunch* 🍽️  
@@ -40,7 +40,7 @@
 
 ## Thursday, 6 March  
 
-- **09:30 - 10:30**: **Check-in:** Daily stand-up, goals for the day, and discussion on interpolation for generic Kerr.  
+- **09:30 - 10:30**: **Check-in:** Staff Lounge, Floor 4 Building 54. Daily stand-up, goals for the day, and discussion on interpolation for generic Kerr.  
 - **10:30 - 11:00**: *Coffee break* ☕  
 - **11:00 - 13:00**: Work on assigned tasks  
 - **13:00 - 14:00**: *Lunch* 🍽️  
@@ -51,7 +51,7 @@
 
 ## Friday, 7 March  
 
-- **10:00 - 10:30**: Organize tasks  
+- **10:00 - 10:30**: Organize tasks.  Staff Lounge, Floor 4 Building 54
 - **10:30 - 11:00**: *Coffee break* ☕  
 - **11:00 - 13:00**: **Wrap-up meeting & future task planning**  
 - **13:00 - 14:00**: *Lunch* 🍽️  
