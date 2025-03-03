@@ -100,3 +100,14 @@ These plots will demonstrate the impact of the new waveform model on the science
   - **Goal:** Determine the SNR threshold needed to measure small eccentricities and spins accurately.
 
 
+Goals of the day:
+- Niels: I want the trajectory to stop the trajectory on certain surface. 
+- Christian: developer guide for the trajectory.
+- Susanna: Extending the trajectory 1PA and beyond.
+- Patrick: Working on the tutorials, provide feedback! Also happy to do other tasks
+- Chris: Working on the tutorials, provide feedback! Also happy to do other tasks
+- Ollie: trash french GPUs 
+- Loic: tutorials + understand the structure of FEW, hybrid
+- Eccentric, tutorials + understand the structure of FEW, hybrid, fluxes to provide
+- Full inspiral merger ringdown model
+- 
