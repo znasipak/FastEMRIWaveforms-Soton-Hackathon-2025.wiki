@@ -15,7 +15,7 @@
 
 ## Tuesday, 4 March  
 
-- **09:45 - 10:00**: **Check-in** Staff Lounge, Floor 4 Building 54
+- **09:45 - 10:00**: **Check-in:** Staff Lounge, Floor 4 Building 54
 - **10:00 - 11:00**: **Discussion with Singapore:** Topics include Superkludge, secondary spin, and resonance. Assign tasks for Eastern online and in-person participants.  
 - **11:00 - 11:30**: *Coffee break* ☕  
 - **11:30 - 12:45**: Work on assigned tasks  
