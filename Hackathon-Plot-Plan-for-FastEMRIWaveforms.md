@@ -13,17 +13,22 @@ These plots will assess how closely the FastEMRIWaveforms results match referenc
 - **Plot Name:** _Phase Drift Comparison_  
   - **X-axis:** Time (years)  
   - **Y-axis:** Phase error (radians)  
-  - **Goal:** Compare phase evolution of FEW-generated trajectories against a post-Newtonian (PN) benchmark after several years of inspiral.
+  - **Goal:** Compare phase evolution of FEW-generated trajectories against a post-Newtonian (PN) benchmark after several years of inspiral. Understand the transition from PN to relativistic fluxes.
 
-- **Plot Name:** _Trajectory Mismatch vs. ODE error_  
+- **Plot Name:** _Trajectory Mismatch vs. ODE error Lorenzo _  
   - **X-axis:** ODE error
   - **Y-axis:** Dephasing against high-resolution reference trajectory  
   - **Goal:** Show how decreasing ODE error improves trajectory accuracy but with diminishing returns.
 
+- **Plot Name:** Interpolated Fluxes vs. Numerical fluxes_  
+  - **X-axis:** p,e
+  - **Y-axis:** relative difference
+  - **Goal:** Which errors are we making in the interpolation
+
 ### **Amplitude Module**
 - **Plot Name:** _Mode Amplitude Errors_  
   - **X-axis:** Mode index (e.g., \( n \), \( m \), \( \ell \))  
-  - **Y-axis:** Relative error in amplitude compared to Teukolsky solutions  
+  - **Y-axis:** Relative error in amplitude compared to Teukolsky in sparse points 
   - **Goal:** Highlight discrepancies.  
 
 ### **Waveform Module**
@@ -41,7 +46,7 @@ These plots will measure the computational efficiency of different modules.
 - **Plot Name:** _ODE Integration Time vs. ODE error/Accuracy_  
   - **X-axis:** ODE error
   - **Y-axis:** Computation time (ms)  
-  - **Goal:** Demonstrate the trade-off between accuracy and speed in trajectory generation.
+  - **Goal:** Demonstrate the trade-off between accuracy and speed in trajectory generation. Justification for the default.
 
 ### **Amplitude Module**
 - **Plot Name:** _Interpolation Time per Mode_  
@@ -64,7 +69,7 @@ These plots will demonstrate the impact of the new waveform model on the science
 - **Plot Name:** _Inspiral Lifetime vs. Spin/Eccentricity_  
   - **X-axis:** Black hole spin and eccentricity \( a, e \)  
   - **Y-axis:** Inspiral duration (years)  
-  - **Goal:** Show how the spin of the primary black hole and eccentricity affects the inspiral time, relevant for LISA observation windows and formation scenarios, how does this compare to previous Peter and Matthew or 5PN?
+  - **Goal:** Show how the spin of the primary black hole and eccentricity affects the inspiral time, relevant for LISA observation windows and formation scenarios, how does this compare to previous Peters and Matthew or 5PN?
 
 ### **Amplitude Module**
 - **Plot Name:** _SNR Comparison Between AAK and Kerr Models_  
@@ -83,8 +88,13 @@ These plots will demonstrate the impact of the new waveform model on the science
   - **Y-axis:** Uncertainty in sky localization (deg²)  
   - **Goal:** Show how including more waveform modes improves LISA’s ability to localize sources.
 
-### **Additional Science Plots**
-- **Plot Name:** _RedshiftHorizon Plot_
+- **Plot Name:** _High eccentric SNRs_  
+  - **X-axis:** Eccentricity
+  - **Y-axis:** SNR, lifetime
+  - **Goal:** Do these sources matter?
+
+
+- **Plot Name:** _Redshift Horizon Plot_
   - **X-axis:** Primary mass \( M \) (in \( M_\odot \))  
   - **Y-axis:** Maximum redshift \( z \)  
   - **Goal:** Show how far LISA can detect EMRIs in redshift space.
@@ -97,7 +107,7 @@ These plots will demonstrate the impact of the new waveform model on the science
 - **Plot Name:** _Fisher Matrix: Minimum Measurable Eccentricity and Spin_  
   - **X-axis:** Signal-to-noise ratio (SNR)  
   - **Y-axis:** Minimum detectable eccentricity/spin  
-  - **Goal:** Determine the SNR threshold needed to measure small eccentricities and spins accurately.
+  - **Goal:** What is the smallest eccentricity and spins accurately.
 
 
 Goals of the day:
