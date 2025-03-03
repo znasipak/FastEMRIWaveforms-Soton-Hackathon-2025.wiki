@@ -2,6 +2,8 @@
 
 This document outlines the key plots for the paper associated with the new release of the FastEMRIWaveforms package. The plots are categorized based on their focus: **accuracy**, **speed**, and **science with EMRIs**. Each section can be expanded with additional plots as necessary. Each plot should have an accompanying text describing what the plot wants to communicate. The goal is to implement two Python scripts per plot: one to generate the data to make the plot and one for generating the plot.
 
+Paper plot repo can be found [here.](https://github.com/cchapmanbird/KerrEccentricEquatorialFigures)
+
 ---
 
 ## **1. Accuracy**  
