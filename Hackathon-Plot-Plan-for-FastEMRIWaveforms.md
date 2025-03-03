@@ -110,4 +110,10 @@ Goals of the day:
 - Loic: tutorials + understand the structure of FEW, hybrid
 - Eccentric, tutorials + understand the structure of FEW, hybrid, fluxes to provide
 - Full inspiral merger ringdown model
-- 
+- Jonathan: Plots, Waveform integration
+- Phil: resonance, generic Kerr interpolation, relation with other variables (convention doc)
+- Christian: GPUs for trajectory
+- Zach: Plots accuracy, build the 4D spline, what is the initial generic grid.
+Needed stuff:
+- Plots
+Assign yourself one single task you want to get done by today, realistically.
