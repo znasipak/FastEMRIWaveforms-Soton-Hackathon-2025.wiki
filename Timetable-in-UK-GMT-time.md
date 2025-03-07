@@ -51,7 +51,8 @@
 
 ## Friday, 7 March  
 
-- **10:00 - 10:30**: Organize tasks.  Staff Lounge, Floor 4 Building 54
+- **09:45 - 10:00**: Organize tasks.  Building 58, Room 1049
+- **10:00 - 10:30**: Work on assigned tasks
 - **10:30 - 11:00**: *Coffee break* ☕  
 - **11:00 - 13:00**: **Wrap-up meeting & future task planning**  
 - **13:00 - 14:00**: *Lunch* 🍽️  
